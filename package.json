@@ -1,0 +1,23 @@
+{
+    "name": "com.tglgames.tgl-file-utility",
+    "version": "1.0.0",
+    "displayName": "TGL File Utility",
+    "description": "This is an file utility package, used by fire operations in other packages by same developer",
+    "author": {
+        "name" : "Rishabh Jain",
+        "email" : "thegamelearner@gmail.com",
+        "url" : "https://tglblog.vercel.app/"
+     },
+    "unity": "2019.1",
+    "unityRelease": "0b5",
+    "documentationUrl": "",
+    "changelogUrl": "",
+    "licensesUrl": "https://opensource.org/license/apache-2-0",
+    "dependencies": { },
+   "keywords": [
+      "File IO",
+      "File read write",
+      "File utility",
+      "TGL"
+    ]
+  }
